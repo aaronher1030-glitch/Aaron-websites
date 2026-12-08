@@ -7,5 +7,6 @@ A collection of web projects.
 | [`chembank/`](chembank/) | Chemistry problem bank (Vite + TypeScript, Cloudflare Pages) |
 | [`lemma/`](lemma/) | Lemma AMO problem bank (Vite + React + TypeScript, Cloudflare Pages) |
 | [`sslg/`](sslg/) | SSLG site (Vite + TypeScript, Cloudflare Pages) |
+| [`shs/`](shs/) | SHS for Dummies — Grade 11–12 reviewer for Gen Math, Stats, Gen Science, Chemistry (Vite + React + TypeScript, Cloudflare Pages) |
 
 Each folder is a standalone project with its own `package.json` and build scripts.

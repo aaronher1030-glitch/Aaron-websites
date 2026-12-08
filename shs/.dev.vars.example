@@ -1,0 +1,17 @@
+# Copy this file to `.dev.vars` for local Cloudflare Pages Functions.
+# `.dev.vars` is gitignored.
+
+# Google Cloud Console -> APIs & Services -> Credentials -> OAuth client ID.
+GOOGLE_CLIENT_ID=your-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your-client-secret
+
+# A long random string. Generate one with:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+SESSION_SECRET=replace-with-a-long-random-string
+
+# Local origin used in the Google callback URL.
+APP_ORIGIN=http://localhost:8788
+
+# Local-only sign-in for testing the group board without Google.
+# The endpoint also refuses non-localhost origins. Never set this in production.
+# ALLOW_DEV_LOGIN=true

@@ -1,0 +1,553 @@
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .hero-visual {
+    max-width: 620px;
+  }
+
+  .coverage-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem 2rem;
+  }
+
+  .question-layout,
+  .practice-layout,
+  .drill-layout,
+  .progress-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .practice-summary {
+    position: static;
+  }
+
+  .drill-aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 1.5rem;
+  }
+
+  .results-summary {
+    grid-template-columns: auto 1fr;
+  }
+}
+
+@media (max-width: 980px) {
+  /* About lives in the footer too; reclaim header width for the extra nav item. */
+  .about-link {
+    display: none;
+  }
+}
+
+@media (max-width: 880px) {
+  .site-nav {
+    gap: 0.7rem;
+  }
+
+  .site-nav a {
+    font-size: 0.86rem;
+  }
+
+  .step-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .step-grid li {
+    padding-top: 0.7rem;
+  }
+
+  .bank-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .results-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .subject-grid-large {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+
+  .site {
+    padding-bottom: calc(58px + env(safe-area-inset-bottom));
+  }
+
+  .site-main {
+    padding-bottom: 2.5rem;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .header-inner {
+    min-height: 56px;
+    gap: 0.7rem;
+  }
+
+  .header-tools {
+    margin-left: auto;
+  }
+
+  .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .account-menu > summary,
+  a.account-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .logo-name,
+  .logo-sub {
+    font-size: 0.98rem;
+  }
+
+  .bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    border-top: 1px solid var(--rule);
+    background: var(--paper);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .bottom-nav a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .page-head {
+    padding: 1.4rem 0 1.2rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero {
+    padding-top: 1.6rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.1rem, 10vw, 2.8rem);
+  }
+
+  .hero-actions .btn {
+    flex: 1;
+  }
+
+  .hero-visual {
+    padding: 0.85rem;
+  }
+
+  .stat-band {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat {
+    padding: 0.8rem;
+  }
+
+  .stat + .stat {
+    border-left: 0;
+  }
+
+  .stat:nth-child(even) {
+    border-left: 1px solid var(--rule);
+  }
+
+  .stat:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+
+  .subject-grid,
+  .subject-grid-large {
+    grid-template-columns: 1fr;
+  }
+
+  .coverage-grid {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+
+  .coverage-col li {
+    padding: 0.45rem 0;
+  }
+
+  .cta-band {
+    align-items: flex-start;
+  }
+
+  .cta-band .btn {
+    width: 100%;
+  }
+
+  .topic-head {
+    grid-template-columns: auto 1fr;
+    gap: 0.6rem;
+  }
+
+  .topic-meta {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+    padding-left: 1.6rem;
+  }
+
+  .lesson-list,
+  .topic-foot {
+    margin-left: 0;
+  }
+
+  .subject-title-row {
+    align-items: flex-start;
+  }
+
+  .subject-sigil.large {
+    width: 2.6rem;
+    height: 2.6rem;
+    font-size: 0.75rem;
+  }
+
+  .lesson-row {
+    min-height: 48px;
+  }
+
+  .term-list > div {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+
+  .lesson-nav-link {
+    max-width: 48%;
+  }
+
+  .bank-controls {
+    gap: 0.55rem;
+    padding: 0.65rem;
+  }
+
+  .field input,
+  .field select {
+    min-height: 46px;
+  }
+
+  .filter-pill {
+    min-height: 40px;
+  }
+
+  .btn {
+    min-height: 44px;
+  }
+
+  .btn-small {
+    min-height: 44px;
+  }
+
+  .text-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .practice-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+
+  .practice-summary {
+    order: -1;
+    width: 100%;
+  }
+
+  .practice-start-tail {
+    display: block;
+  }
+
+  .mode-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .question-layout,
+  .question-main {
+    gap: 1rem;
+  }
+
+  .question-card {
+    padding: 0.9rem;
+  }
+
+  .question-stem {
+    font-size: 1.02rem;
+  }
+
+  .choice {
+    min-height: 48px;
+    padding: 0.7rem;
+  }
+
+  .question-aside {
+    gap: 1.1rem;
+  }
+
+  .drill-head {
+    align-items: flex-start;
+    padding-top: 1rem;
+  }
+
+  .drill-head h1 {
+    font-size: 1.35rem;
+  }
+
+  .drill-aside {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .set-map {
+    grid-template-columns: repeat(10, 1fr);
+  }
+
+  .drill-shortcuts {
+    display: none;
+  }
+
+  .results-summary {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .score-ring-wrap {
+    width: 128px;
+    margin: 0 auto;
+  }
+
+  .results-actions {
+    grid-column: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .results-actions .btn {
+    width: 100%;
+  }
+
+  .results-actions .btn-primary {
+    grid-column: 1 / -1;
+  }
+
+  .results-actions .text-link {
+    justify-self: center;
+    align-self: center;
+  }
+
+  .review-head {
+    gap: 0.3rem;
+  }
+
+  .review-card {
+    padding: 0.85rem;
+  }
+
+  .review-answers span {
+    min-width: 5.8rem;
+  }
+
+  .progress-layout {
+    gap: 1rem;
+  }
+
+  .masthead,
+  .mastery-row-head {
+    flex-wrap: wrap;
+  }
+
+  .danger-zone {
+    align-items: flex-start;
+  }
+
+  .danger-zone .btn {
+    width: 100%;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    padding-top: 1.6rem;
+  }
+
+  .footer-stamp-row {
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+  }
+
+  /* Focused drill: hide global chrome, pin the actions. */
+  .site-focus {
+    padding-bottom: 0;
+  }
+
+  .site-focus .site-footer,
+  .site-focus .bottom-nav,
+  .site-focus .about-link {
+    display: none;
+  }
+
+  .site-focus .site-main {
+    padding-bottom: 7.5rem;
+  }
+
+  .site-focus .drill-actions {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.45rem;
+    padding: 0.55rem var(--gutter) calc(0.55rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--rule);
+    background: var(--paper);
+  }
+
+  .site-focus .drill-actions-main {
+    flex: 1;
+    flex-wrap: nowrap;
+  }
+
+  .site-focus .drill-actions-main .btn-primary {
+    flex: 1;
+  }
+
+  .site-focus .drill-actions-side {
+    flex-wrap: nowrap;
+  }
+
+  .site-focus .drill-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .bank-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bank-controls .search-field {
+    grid-column: 1 / -1;
+  }
+
+  .bank-controls .field:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .mode-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .results-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-badges {
+    gap: 0.3rem 0.6rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .page-actions .btn,
+  .lesson-cta-actions .btn,
+  .question-actions .btn {
+    width: 100%;
+  }
+
+  .question-actions .btn-small {
+    width: auto;
+  }
+
+  .stat-value {
+    font-size: 1.45rem;
+  }
+
+  .cta-band {
+    padding: 1.2rem;
+  }
+
+  .footer-links {
+    gap: 0.35rem 1rem;
+  }
+
+  .set-map {
+    grid-template-columns: repeat(8, 1fr);
+  }
+
+  .drill-actions {
+    align-items: stretch;
+  }
+
+  .site-focus .drill-actions-side .text-button {
+    min-height: 44px;
+    padding: 0 0.1rem;
+  }
+
+  .review-head > * + *::before {
+    content: none;
+  }
+
+  .review-head {
+    gap: 0.3rem 0.5rem;
+  }
+
+  .history-row {
+    gap: 0.5rem;
+  }
+
+  .history-name {
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .logo-sub {
+    display: none;
+  }
+
+  .about-link {
+    padding-inline: 0.4rem;
+  }
+
+  .bottom-nav a {
+    font-size: 0.6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

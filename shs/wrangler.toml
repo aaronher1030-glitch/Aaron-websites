@@ -1,0 +1,10 @@
+name = "shs-dummies"
+compatibility_date = "2026-12-07"
+pages_build_output_dir = "dist"
+
+# Replace the placeholder ID with the one printed by:
+#   npx wrangler d1 create shs-dummies
+[[d1_databases]]
+binding = "DB"
+database_name = "shs-dummies"
+database_id = "00000000-0000-0000-0000-000000000000"
