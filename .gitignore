@@ -1,6 +1,30 @@
-# Non-website working files
+# Build output and installed packages
+node_modules/
+dist/
+dist-ssr/
+.wrangler/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+.dev.vars
+*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+
+# Freebuff Desktop working files (root only, so chembank/content stays tracked)
+.freebuff/
 .playwright-mcp/
-content/
-tools/
-extract.js
-lemma-extracted.json
+/content/
+/tools/
+/extract.js
+/lemma-extracted.json
+
+# Windows shortcut
+*.lnk
